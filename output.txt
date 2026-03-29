@@ -1,0 +1,40 @@
+----- FACTORIAL -----
+0! = 1
+1! = 1
+5! = 120
+10! = 3628800
+
+----- FIBONACCI -----
+n = 5
+Naive: 5 Calls: 15
+Memo: 5 Calls: 9
+
+n = 10
+Naive: 55 Calls: 177
+Memo: 55 Calls: 19
+
+n = 20
+Naive: 6765 Calls: 21891
+Memo: 6765 Calls: 39
+
+n = 30
+Naive: 832040 Calls: 2692537
+Memo: 832040 Calls: 59
+
+----- TOWER OF HANOI (N=3) -----
+Move disk 1 from A to C
+Move disk 2 from A to B
+Move disk 1 from C to B
+Move disk 3 from A to C
+Move disk 1 from B to A
+Move disk 2 from B to C
+Move disk 1 from A to C
+
+Stored Moves in Stack: 7
+
+----- BINARY SEARCH -----
+Key: 7 Index: 3 Mid visited: [3]
+Key: 1 Index: 0 Mid visited: [3, 1, 0]
+Key: 13 Index: 6 Mid visited: [3, 5, 6]
+Key: 2 Index: -1 Mid visited: [3, 1, 0]
+Empty array search: -1
